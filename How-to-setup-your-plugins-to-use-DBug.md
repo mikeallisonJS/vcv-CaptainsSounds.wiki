@@ -19,7 +19,7 @@
 # Step 4
 - Setup and send data to DBug from within your module - Max 20 lines, 256 char
 
-`if (dBugConnected()) {
+ ` if (dBugConnected()) {
 
         DBugMessages debugMsg;
 
