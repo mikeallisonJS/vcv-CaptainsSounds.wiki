@@ -1,24 +1,26 @@
 
 # Step 1
-- Add CSModule base class to your project or add the methods to your existing one
+Add CSModule base class to your project or add the methods to your existing one
 
 [CSModule.hpp](https://github.com/captainssounds/vcv-CaptainsSounds/blob/master/src/CSModule.hpp)
 
 [CSModule.cpp](https://github.com/captainssounds/vcv-CaptainsSounds/blob/master/src/CSModule.cpp)
 
 # Step 2
-- Use CSModule as a base class for your module (skip this step if you have added lines to your own)
+Use CSModule as a base class for your module (skip this step if you have added lines to your own)
 
 [Example Module](https://github.com/captainssounds/vcv-CaptainsSounds/blob/master/src/Dip.hpp)
 
 # Step 3
-- Add the following type definition to a constants file or one of your base classes
+Add the following type definition to a constants file or one of your base classes
 
 `typedef char DBugMessages[20][256];`
 
 # Step 4
-- Setup and send data to DBug from within your module - Max 20 lines, 256 char
+Setup and send data to DBug from within your module - Max 20 lines, 256 char
+
 `
+
 if (dBugConnected()) {
 
         DBugMessages debugMsg;
@@ -38,6 +40,7 @@ if (dBugConnected()) {
         sendToDBug(debugMsg);
 
     }
+
 `
 
 # That's it!
