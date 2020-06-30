@@ -1,3 +1,4 @@
+Edited for version 1.0.6
 
 # Step 1
 Add CSModule base class to your project or add the methods to your existing one
