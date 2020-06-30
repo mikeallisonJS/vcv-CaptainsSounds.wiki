@@ -27,7 +27,8 @@ Set the DBug refresh rate (this helps keeps cpu usage down). Default is every 16
 # Step 5
 Setup and send data to DBug from within your module - Max 20 lines, 256 char
 
-`if (dBugConnected() && isDBugRefresh()) {
+```
+if (dBugConnected() && isDBugRefresh()) {
     DBugMessages debugMsg;
     sprintf(debugMsg[0], "LP Param: %f", lpParam);
     sprintf(debugMsg[1], "LP Freq: %f", lpFrequency);
@@ -37,7 +38,8 @@ Setup and send data to DBug from within your module - Max 20 lines, 256 char
     sprintf(debugMsg[5], "Output Voltage: %f", outputV);
 
     sendToDBug(debugMsg);
-}`
+}
+```
 
 # Step 6
 Increment the refresh counter in your module process() call
